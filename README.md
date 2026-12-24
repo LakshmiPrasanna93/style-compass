@@ -38,11 +38,20 @@ It never drops a must-have. If those alone are too heavy, it says so instead of 
 - **Clothes stop at a week.** A 30-night trip needs a washing machine, not 30 tops. With laundry, it stops at four days.
 - **Heavy things are worn.** Coats and boots go on the "wear on the way" list and don't count towards the bag.
 
+## How it was made
+
+| | |
+|---|---|
+| **My contribution** | The idea is mine, and so was the call to merge trip packing into it. I set the product direction and decided what shipped. |
+| **Development** | AI-assisted, under my direction. |
+| **AI in the product** | **None.** The style guide and the packing list come from rules and formulas. |
+| **Evidence and docs** | 23 tests. No PRD, and no user testing yet. |
+
 ## What it can't do
 
 Eight palettes and four shapes can't cover everyone. Colours on a screen also differ from fabric, so treat the palette as a direction.
 
-The wardrobe is a suggestion, not a record of what you own. Packing weights are rough averages that I set by hand, so weigh the bag before you leave. It doesn't check airline rules, liquids limits or visas.
+The wardrobe is a suggestion, not a record of what you own. Packing weights are rough averages, not measurements, so weigh the bag before you leave. It doesn't check airline rules, liquids limits or visas.
 
 ## Run it
 
